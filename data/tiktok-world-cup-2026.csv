@@ -1,0 +1,28 @@
+type,name,tag,views,videos
+player,"Lionel Messi",messi,700706739209,24082765
+player,"Cristiano Ronaldo",ronaldo,580616186471,21374100
+player,"Neymar Jr",neymar,401631154887,16672592
+player,"Kylian Mbappé",mbappe,269019697699,6152365
+player,"Lamine Yamal",lamineyamal,147541460504,4400914
+player,"Erling Haaland",haaland,59426164909,1179807
+player,"Vinícius Jr",vinicius,54417253760,1394582
+player,"Jude Bellingham",bellingham,51193620673,1287248
+player,"Mohamed Salah",salah,37037251252,1707714
+player,"Ousmane Dembélé",dembele,23762685327,573402
+player,"Endrick",endrick,15564592939,347313
+player,"Antoine Griezmann",griezmann,12694310055,273658
+player,"Harry Kane",harrykane,7860206883,240444
+player,"Luka Modrić",lukamodric,7365057666,215108
+player,"Christian Pulisic",pulisic,2242333418,70612
+team,"Argentina",argentina,630981236952,26132387
+team,"France",france,576512216157,31751764
+team,"Germany",germany,298733826344,20098393
+team,"Spain",spain,209824419537,11898288
+team,"Brazil",brazil,197274929140,11636053
+team,"England",england,196018363662,7364969
+team,"Saudi Arabia",saudiarabia,163152024923,13617133
+team,"Morocco",morocco,162846914100,6961272
+team,"Portugal",portugal,159579277697,10308528
+team,"Croatia",croatia,49824274833,2482375
+team,"Netherlands",netherlands,42297442962,3580431
+team,"United States",usmnt,2864129564,72462
