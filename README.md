@@ -5,7 +5,7 @@ ranked by hashtag views and by how many creators reference them — plus the
 co-mention social graph between them. **June 2026 snapshot.** Aggregate rollups
 only (per-entity totals and edge weights), never individual creators.
 
-📊 **Study:** https://crawlora.net/blog/tiktok-world-cup-2026
+📊 **Study:** [https://crawlora.net/blog/tiktok-world-cup-2026](https://crawlora.net/blog/tiktok-world-cup-2026?utm_source=github&utm_medium=referral&utm_campaign=tiktok-world-cup-2026)
 
 ## Headline
 
@@ -38,4 +38,4 @@ attribute **Crawlora** and link back to the study.
 ## Source
 
 Generated from the Crawlora TikTok APIs (hashtag stats + creator search).
-Learn more: https://crawlora.net
+Learn more: [https://crawlora.net](https://crawlora.net?utm_source=github&utm_medium=referral&utm_campaign=tiktok-world-cup-2026)
